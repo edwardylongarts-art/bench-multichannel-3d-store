@@ -1,0 +1,330 @@
+{
+  "closeups": {
+    "01_entrance_promo": {
+      "zone_id": "01_Entrance_Promo",
+      "image": "closeup_01_entrance_promo.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "callouts": {},
+      "features": {
+        "BENCH/ Portal": [
+          1248.5,
+          282.4
+        ],
+        "EAS Sensors": [
+          983.6,
+          572.6
+        ],
+        "New Arrivals Table": [
+          917.4,
+          482.2
+        ],
+        "SALE Zone": [
+          245.8,
+          699.9
+        ]
+      }
+    },
+    "02_merchandise": {
+      "zone_id": "02_Merchandise",
+      "image": "closeup_02_merchandise.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "callouts": {
+        "1": {
+          "px": [
+            460.9,
+            526.0
+          ],
+          "text": "QR code on shelf & table links to BENCH/ mobile app"
+        }
+      },
+      "features": {
+        "Wall Shelving + QR": [
+          325.5,
+          897.5
+        ],
+        "Folding Tables + QR": [
+          987.6,
+          751.8
+        ],
+        "Apparel Racks": [
+          1084.6,
+          436.1
+        ],
+        "BENCH/ body Wall": [
+          908.1,
+          283.1
+        ]
+      }
+    },
+    "03_pos_cashier": {
+      "zone_id": "03_POS_Cashier",
+      "image": "closeup_03_pos_cashier.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "callouts": {
+        "6": {
+          "px": [
+            952.5,
+            326.8
+          ],
+          "text": "App loyalty, e-wallet & digital receipts at POS"
+        }
+      },
+      "features": {
+        "POS Counter": [
+          933.3,
+          726.9
+        ],
+        "Dual POS Terminals": [
+          962.1,
+          597.8
+        ],
+        "Queue Stanchions": [
+          662.6,
+          777.8
+        ],
+        "CASHIER / POS Sign": [
+          1067.5,
+          216.1
+        ]
+      }
+    },
+    "04_click_and_collect": {
+      "zone_id": "04_Click_And_Collect",
+      "image": "closeup_04_click_and_collect.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "callouts": {
+        "3": {
+          "px": [
+            815.8,
+            247.5
+          ],
+          "text": "Online order pickup here (Click-and-Collect counter)"
+        }
+      },
+      "features": {
+        "Pickup Counter": [
+          875.5,
+          698.2
+        ],
+        "PICK UP HERE Mat": [
+          818.5,
+          929.8
+        ],
+        "Ready Parcel Shelves": [
+          1116.3,
+          436.3
+        ],
+        "Stockroom Doorway": [
+          790.2,
+          453.5
+        ]
+      }
+    },
+    "05_digital_kiosk": {
+      "zone_id": "05_Digital_Kiosk",
+      "image": "closeup_05_digital_kiosk.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "callouts": {
+        "2": {
+          "px": [
+            947.2,
+            99.0
+          ],
+          "text": "Digital kiosk: full online catalog & out-of-stock orders"
+        }
+      },
+      "features": {
+        "SHOP ONLINE Kiosks": [
+          1223.5,
+          655.3
+        ],
+        "Scan & Order QR": [
+          699.5,
+          836.9
+        ],
+        "Tablet Station": [
+          944.4,
+          683.1
+        ],
+        "Click & Collect Link": [
+          1004.3,
+          523.5
+        ]
+      }
+    },
+    "06_returns_service": {
+      "zone_id": "06_Returns_Service",
+      "image": "closeup_06_returns_service.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "callouts": {
+        "5": {
+          "px": [
+            933.1,
+            255.1
+          ],
+          "text": "Buy online, return in store (BORIS) & service desk"
+        }
+      },
+      "features": {
+        "Navy Returns Desk": [
+          901.6,
+          756.8
+        ],
+        "Accessible Low Counter": [
+          999.3,
+          841.4
+        ],
+        "Online/Store Bins": [
+          1044.8,
+          671.0
+        ],
+        "RETURNS & SERVICE Sign": [
+          1090.8,
+          198.4
+        ]
+      }
+    },
+    "07_stockroom_fulfillment": {
+      "zone_id": "07_Stockroom_Fulfillment",
+      "image": "closeup_07_stockroom_fulfillment.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "callouts": {
+        "4": {
+          "px": [
+            714.8,
+            369.6
+          ],
+          "text": "Shared inventory for online & in-store fulfillment"
+        }
+      },
+      "features": {
+        "Island Inventory Racks": [
+          720.1,
+          784.2
+        ],
+        "Fulfillment Packing Bench": [
+          1085.3,
+          438.9
+        ],
+        "SHARED INVENTORY Totes": [
+          986.0,
+          387.8
+        ],
+        "Staff Flow to Pickup": [
+          1211.4,
+          510.2
+        ]
+      }
+    }
+  },
+  "customer_path_view": {
+    "image": "render_customer_path_base.png",
+    "resolution": [
+      2200,
+      1400
+    ],
+    "waypoints": {
+      "IN": [
+        1297.5,
+        1070.1
+      ],
+      "Promo & SALE": [
+        1102.8,
+        1006.1
+      ],
+      "Merchandise & QR": [
+        793.3,
+        946.9
+      ],
+      "Digital Kiosk": [
+        1158.5,
+        590.5
+      ],
+      "Click & Collect": [
+        1241.3,
+        514.5
+      ],
+      "Returns": [
+        1331.1,
+        640.6
+      ],
+      "POS Checkout": [
+        1427.4,
+        751.4
+      ],
+      "OUT": [
+        1346.8,
+        1035.5
+      ],
+      "Shared Stockroom": [
+        929.0,
+        463.5
+      ]
+    },
+    "callouts": {
+      "1": {
+        "px": [
+          777.9,
+          884.7
+        ],
+        "text": "QR code on shelf & table links to BENCH/ mobile app"
+      },
+      "2": {
+        "px": [
+          1170.8,
+          495.1
+        ],
+        "text": "Digital kiosk: full online catalog & out-of-stock orders"
+      },
+      "3": {
+        "px": [
+          1261.3,
+          369.2
+        ],
+        "text": "Online order pickup here (Click-and-Collect counter)"
+      },
+      "4": {
+        "px": [
+          756.4,
+          491.1
+        ],
+        "text": "Shared inventory for online & in-store fulfillment"
+      },
+      "5": {
+        "px": [
+          1386.5,
+          514.9
+        ],
+        "text": "Buy online, return in store (BORIS) & service desk"
+      },
+      "6": {
+        "px": [
+          1476.7,
+          636.9
+        ],
+        "text": "App loyalty, e-wallet & digital receipts at POS"
+      }
+    }
+  }
+}
